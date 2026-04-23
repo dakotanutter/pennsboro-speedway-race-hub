@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #e5e7eb;
+  background: #030303;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, rgba(29, 155, 255, 0.12), transparent 38%),
+    linear-gradient(180deg, #05070b 0%, #030303 100%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(29, 155, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 155, 255, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), transparent 85%);
+  opacity: 0.35;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.text-neon {
+  text-shadow:
+    0 0 10px rgba(88, 184, 255, 0.9),
+    0 0 24px rgba(29, 155, 255, 0.75),
+    0 0 44px rgba(29, 155, 255, 0.45);
+}
+
+.glass-panel {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.track-scanlines::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02) 0%,
+    rgba(255, 255, 255, 0.02) 50%,
+    rgba(0, 0, 0, 0.04) 50%,
+    rgba(0, 0, 0, 0.04) 100%
+  );
+  background-size: 100% 4px;
+  opacity: 0.16;
+}
+
+.track-fog {
+  background:
+    radial-gradient(circle at 15% 25%, rgba(255, 255, 255, 0.06), transparent 26%),
+    radial-gradient(circle at 80% 15%, rgba(29, 155, 255, 0.12), transparent 24%),
+    radial-gradient(circle at 50% 85%, rgba(255, 255, 255, 0.05), transparent 28%);
+}
